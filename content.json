@@ -1,0 +1,962 @@
+[
+ {
+  "n": "01",
+  "act": "Understand The World",
+  "title": "Atelier OS. The art of working together.",
+  "f": {
+   "copy": "Every jewel begins with a human connection. We designed a workspace for the people who turn that connection into something extraordinary.",
+   "detail": "Designing a connected internal workspace for Farah Khan World. UI Strategy for Digital Products · ISDI · 2026. Team: Fiza Ali, Anagha Shetty, Hetvi Mehta, Sanskruti Vispute, Nishita Bajaj, Arushi Dekate.",
+   "assets": "Official hero jewellery (Rare by Design, A Royal Bloom); final sales dashboard 401:14913 or approved successor; actual logo.",
+   "comp": "Full-height split hero, ivory editorial type left, emerald jewellery in a deep teal architectural aperture right; one real dashboard floats in front, not a generated UI. Small course and team credits below title.",
+   "motion": "Reveal title and motif once; dashboard enters 24px then settles. Scroll cue and skip to content.",
+   "why": "Introduce the project as the systems behind a luxury jewellery house, not a collection of dashboards. The title is an editorial proposal; confirm the product name and the exact team/course credit before export. Keep the opening clean and use the same wordmark treatment that the team actually approves.",
+   "source": "EA2 p1; Figma About the Brand 12:84; demo.txt.",
+   "verify": "Confirm title, course, team order, brand usage and authorized hero asset.",
+   "bridge": "Before showing the software, establish what it takes to deliver a jewel."
+  }
+ },
+ {
+  "n": "02",
+  "act": "Understand The World",
+  "title": "The making of a promise.",
+  "f": {
+   "copy": "A client shares a wish. A designer gives it form. A sourcing specialist finds the right stone. A workshop brings it to life. Somewhere between them, a salesperson makes a promise.",
+   "detail": "A client shares a wish. A salesperson understands it. A designer interprets it. A costing team prices it. A sourcing team finds the right stone. A production team brings it to life. The promise depends on all of them.",
+   "assets": "Official lotus or emerald piece image; approved craft photography if available; generated neutral craft detail only if clearly illustrative.",
+   "comp": "A single synthetic ring commission begins here. Show a six-step horizontal ribbon of people and decisions around a ring crop; no fabricated customer photograph.",
+   "motion": "On scroll, draw the thread connecting six nodes. On mobile stack as a vertical story.",
+   "why": "Use one imagined commission as the opening narrative device, not a documented client story. Explain that the visible experience is the finished piece and human relationship; the invisible experience is the transfer of knowledge, responsibility and commitments. The case study investigates this second experience.",
+   "source": "Interview pp7–11; Master Research Deck slides 3–5; Spec §§1–4.",
+   "verify": "Select one authorized jewellery image; label narrative as illustrative.",
+   "bridge": "What kind of project did we undertake to understand that network?"
+  }
+ },
+ {
+  "n": "03",
+  "act": "Understand The World",
+  "title": "A workspace, not a storefront.",
+  "f": {
+   "copy": "This project looks beyond the customer-facing boutique to the teams, records and decisions that keep the house working. The intervention is an internal, role-aware workspace for Farah Khan World.",
+   "detail": "Client: Farah Khan World. Challenge: improve cross-team visibility and operational coordination while keeping the luxury experience human. Primary audience: sales and retail. Supporting audiences: design, costing, sourcing, production, marketing and leadership. Deliverables: research, strategy, architecture, interface system and working prototype draft.",
+   "assets": "EA2 cover, Figma overview frames, approved course/team credits.",
+   "comp": "Compact editorial facts spread: client, brief, users, scope, methods and deliverables; three small actual UI crops on opposite edge.",
+   "motion": "Fade in facts in reading order; no animated numbers.",
+   "why": "Set audience expectations early. This is an academic product-design project with a functional demo, not a production deployment or a claim to replace the ERP. The October scope was office and Mumbai Fort flagship; the later Figma explores more roles. State dates and role split only as supported.",
+   "source": "Spec cover and §§1,4,17; EA2 p1; Figma overview frames 237:6923–6989.",
+   "verify": "Confirm official brief, project start/end, contributions, pilot boundary and latest product status.",
+   "bridge": "To understand the system, we first had to understand the house."
+  }
+ },
+ {
+  "n": "04",
+  "act": "Understand The World",
+  "title": "A house built on meaning.",
+  "f": {
+   "copy": "Artistic expression, personal stories and rare materials define Farah Khan World. Nature, love, architecture and ethics inform the house's design philosophy.",
+   "detail": "Farah Khan World is a founder-led luxury jewellery house built around artistic expression, rare materials and emotional storytelling. Brand launched 2004; company incorporated 2008; manufacturing unit established 2013; Fort flagship opened in 2026. Four pillars: nature, architecture, love and ethics.",
+   "assets": "Official homepage founder/editorial image and Aayat page four pillars; authorized brand logo.",
+   "comp": "Portrait or approved founder image with a thin timeline (2004, 2008, 2013, 2026), four pillar specimens, mini caption sources. Use exact official assets, never a generated portrait.",
+   "motion": "Reveal four pillar tiles sequentially; timeline labels remain static.",
+   "why": "Use the brand narrative as operational context: the value of the piece is bound to individual story and craft, so speed cannot be the sole metric. Explain evolution from private bespoke practice through branded jewellery, distribution and Atelier. Avoid implying historical partnerships remain active today.",
+   "source": "Master consolidated research §§2.1–2.4; Master Research Deck slides 7–13; EA2 p3.",
+   "verify": "Verify approved imagery and milestone wording; no unverifiable public financial data.",
+   "bridge": "The brand's offerings create different operational paths."
+  }
+ },
+ {
+  "n": "05",
+  "act": "Understand The World",
+  "title": "Not every jewel follows the same journey.",
+  "f": {
+   "copy": "Atelier, High Jewellery and Rare by Design express different ways of discovering and buying jewellery. A ready-stock purchase and a bespoke commission place very different demands on the business.",
+   "detail": "Public shopping propositions: Atelier, High Jewellery and Rare By Design. Stakeholder describes two principal business lines: everyday luxury Atelier and bespoke fine jewellery. Atelier reported from ₹1.3 lakh, around three weeks; fine jewellery from ₹2 lakh, around 1–1.5 months. Catalogue structure: proposition × product type × collection.",
+   "assets": "Official Atelier/Aayat, High Jewellery and Rare by Design imagery; interview for ranges.",
+   "comp": "Three tall editorial product portraits, then two horizontal business pathway strips. Differentiate website propositions from the two reported business lines; reported lead times and starting prices beneath.",
+   "motion": "Image crop reveal followed by static comparison; no auto-moving carousel.",
+   "why": "Explain the distinction between an online taxonomy and the operating structure. Rare By Design is a public proposition, not a confirmed third department. Highlight how made-to-order and bespoke introduce dependencies that a normal stock sale may not have. Counts and prices are September snapshots or interview reports.",
+   "source": "Master research §§3.1–3.6; Interview p7; Infographic p1.",
+   "verify": "Confirm product naming and whether to display starting prices publicly.",
+   "bridge": "These propositions are supported by an interconnected business model."
+  }
+ },
+ {
+  "n": "06",
+  "act": "Understand The World",
+  "title": "The value is in the making.",
+  "f": {
+   "copy": "Design expertise, material knowledge, craftsmanship and personal service create value together. Each depends on information travelling accurately between people.",
+   "detail": "Value proposition: design-led, personalized fine jewellery. Key activities: design, costing, sourcing, crafting, quality checks, retail and clienteling. Channels: boutique, website, Instagram, WhatsApp, referrals and assisted selling. Partners: suppliers, workshops and historical retail collaborators. Costs: materials, labour and operational coordination.",
+   "assets": "Official collection photography; FigJam 21:820 business model; verified workshop photo if available.",
+   "comp": "Show a condensed business model canvas as a value chain: partners/resources → activities → relationship/value → channels/revenue; separate cost drivers. Place product detail beside, not behind labels.",
+   "motion": "Draw connectors only when visible; entire diagram readable without motion.",
+   "why": "The research identifies business channels, not verified financial splits. Show how design and sourcing convert material and expertise into an individual commission; how sales and aftercare build relationships; how partners extend capacity. The business model canvas is a useful artifact, but the main slide should emphasize the operational value chain.",
+   "source": "Master research §5; FigJam Farah Khan World Overview 21:820; interview pp7–10.",
+   "verify": "Confirm active partners and exact BMC wording. No speculative margins or revenue percentages.",
+   "bridge": "How does this differ from the broader luxury jewellery landscape?"
+  }
+ },
+ {
+  "n": "07",
+  "act": "Understand The World",
+  "title": "Luxury competes on more than price.",
+  "f": {
+   "copy": "Public-facing benchmarks helped us understand how other jewellery houses express trust, discovery and assisted selling. The opportunity for Farah Khan World is to preserve its distinctive personal relationship while improving coordination.",
+   "detail": "The team's benchmark work compares luxury positioning, storytelling, product discovery and personalized assistance. Zoya, Sabyasachi and Amrapali provide relevant public-facing reference points; the board records similarities, differences, learnings and opportunities. Opportunity: preserve a distinctive founder-led relationship while reducing operational friction.",
+   "assets": "FigJam comparison 3:99 plus 3:83/86/89/93; approved competitor research crops.",
+   "comp": "Three comparison columns, similarities/differences and three takeaways, grounded in original board; avoid claims about competitors' internal systems.",
+   "motion": "Static matrix; reveal takeaways with slight stagger.",
+   "why": "Separate public brand benchmarking from internal ERP/product benchmarking. The former shows customer expectations; it does not reveal competitor internal systems. If the team reviewed enterprise tools, add their actual screenshots and patterns here or in the appendix. Industry findings are not Farah Khan-specific.",
+   "source": "FigJam Comparison 3:99, Similarities 3:89, Differences 3:93, Learnings 3:83, Opportunities 3:86; master research §6.",
+   "verify": "Confirm competitor list, exact positioning axes, dates and any actual SaaS benchmark work.",
+   "bridge": "Public research helped us frame questions, not prescribe a dashboard."
+  }
+ },
+ {
+  "n": "08",
+  "act": "Look Behind The Scenes",
+  "title": "We started with questions, not screens.",
+  "f": {
+   "copy": "Before designing a product, we investigated how the business works. Secondary research established the context; the stakeholder conversation challenged assumptions; synthesis turned evidence into design opportunities.",
+   "detail": "Secondary research → primary stakeholder discussion → synthesis → problem definition → product architecture → design exploration → prototype development. Our goal was to understand where customer, product, order and management information moves, and where it stops.",
+   "assets": "Questionnaire, research deck, interview, FigJam and EA2 original fragments.",
+   "comp": "Long editorial process spine with dated Sep 22/24 milestones, Oct spec and EA2; use document crops like an annotated workbench, not invented sketches.",
+   "motion": "Thread animates along the process once; stage labels available from start.",
+   "why": "Explain why each method mattered: public research established context; stakeholder interview clarified internal reality; FigJam synthesis generated opportunities; system modelling translated requirements into interface decisions. A Double Diamond can be used retrospectively only if labeled as an editorial framework; don't assert an unrecorded methodology.",
+   "source": "Questionnaire pp1–3; Master Research Deck slide 2; interview; spec dated 12 Oct; EA2.",
+   "verify": "Confirm additional research dates, methods and whether a formal Double Diamond was actually used.",
+   "bridge": "First, we looked at what could be learned from outside the organization."
+  }
+ },
+ {
+  "n": "09",
+  "act": "Look Behind The Scenes",
+  "title": "What the outside couldn't tell us.",
+  "f": {
+   "copy": "The storefront made the products, brand and discovery experience visible. Lead ownership, internal systems, production and reporting remained questions for the business itself.",
+   "detail": "Visible: story-led products, Shopify storefront, collection/category discovery, enquiry and checkout signals, flagship experience. Not visible: lead ownership, CRM, ERP, production, internal reporting and cross-team handoffs. Five flows to trace: customer, product, order/production, omnichannel and management.",
+   "assets": "Research infographic p1, master research, official store website.",
+   "comp": "Two-column known/unknown ledger; five information flows shown as thin gemstone-facet paths, evidence taxonomy legend.",
+   "motion": "Reveal five paths; no hiding findings behind hover.",
+   "why": "Explain the evidence convention: fact, observation, interpretation, hypothesis, unknown. Four secondary research passes were consolidated on 22 September. 392 catalogue entries was an observed website snapshot, not actual inventory. Do not collapse uncertain claims across early reports into facts.",
+   "source": "Infographic p1; Master Research Deck slides 2–5, 19; master DOCX §§1–4.",
+   "verify": "Check source links and date for any public screenshot retained.",
+   "bridge": "A digital touchpoint audit showed where the external experience connects to internal work."
+  }
+ },
+ {
+  "n": "10",
+  "act": "Look Behind The Scenes",
+  "title": "Discovery is visible. The handoff is not.",
+  "f": {
+   "copy": "Customers discover jewellery through collections, editorial content, social media and the boutique. The journey from interest to assisted purchase raised questions about how information moves behind the scenes.",
+   "detail": "Customers can discover pieces through collection, category, editorial or celebrity-led paths. Public touchpoints include the website, social platforms, contact form and store. Price-on-request sometimes appeared alongside rupee figures and cart controls; intended sales pathway required clarification.",
+   "assets": "Research-time public website screenshots from source deck, official current site for illustrative comparison.",
+   "comp": "Show three real website crops: collection, product price/enquiry, assisted contact. Annotate the visible pathway and mark the internal handoff as unknown before interview.",
+   "motion": "Crop highlight moves through discovery, consideration, enquiry; respect reduced motion.",
+   "why": "Do not present the price display as a proven defect or claim all enquiries follow the same path. Explain that this was an observation generating research questions about lead routing, pricing and channel handoffs. Scope eventually moves to internal operations, not storefront redesign.",
+   "source": "Master research §§3.6,4; Research Deck slides 20–21; infographic.",
+   "verify": "Get original screenshots and check date; confirm price display interpretation with stakeholder if cited.",
+   "bridge": "We needed to ask the people who manage the experience every day."
+  }
+ },
+ {
+  "n": "11",
+  "act": "Look Behind The Scenes",
+  "title": "The conversation that changed the brief.",
+  "f": {
+   "copy": "On 24 September 2026, a stakeholder discussion shifted our attention from the public experience to the realities of everyday operations: enquiries, costing, stock, approvals, production and reporting.",
+   "detail": "24 September 2026 · Operational discussion with Kainaaz Daruwala. Topics: customer enquiries, client records, costing, design iterations, stock, work in progress, vendors, reporting and adoption. Core finding: existing systems are not seamlessly integrated.",
+   "assets": "Questionnaire and redacted Gemini notes pp7–11; interview name only if approved.",
+   "comp": "Interview dossier, date stamp, three topic clusters and paraphrase about supporting human decisions. Show a redacted note excerpt, not a fake interview photograph.",
+   "motion": "Slow page-stack reveal; no quotation marks on paraphrases.",
+   "why": "Tell the story of the interview: the team asked about real workflows before proposing a solution. The meeting notes are Gemini-generated and should be checked against any recording or participant recollection. Additional production/vendor/sourcing interviews were planned; don't claim they took place unless evidence is supplied.",
+   "source": "Meeting notes pp7–11; Questionnaire pp1–3.",
+   "verify": "Confirm role/title, permission to name stakeholder, exact participant count and any additional interview records.",
+   "bridge": "Several specific operational measures made the problem concrete."
+  }
+ },
+ {
+  "n": "12",
+  "act": "Look Behind The Scenes",
+  "title": "Time is part of the luxury experience.",
+  "f": {
+   "copy": "Reported pricing responses of 24–48 hours, approximately 30% repeat business and three to four design iterations reveal why continuity and timely information matter.",
+   "detail": "24–48 hours: reported pricing response. ~30%: reported repeat business. 3–4: typical design iterations. 3 weeks vs 1–1.5 months: reported Atelier and fine-jewellery lead times. 3–4 months: typical period before vendor rates are reviewed.",
+   "assets": "Meeting notes pp7–11; pricing target conflict from spec/Figma.",
+   "comp": "Four large typographic metrics with short implications; lead times and vendor rate review in secondary line; explicit stakeholder-reported source. Separate original ambition from proposed targets.",
+   "motion": "Fade numbers; never count up from zero or imply measured outcomes.",
+   "why": "Treat numbers as stakeholder-reported, not measured baselines. The notes say pricing ambition 1–2 hours or at least same day; October spec says 3–4 hours; a later Figma costing dashboard says 24h target requires validation. Present the 24–48-hour baseline clearly and defer the accepted target until reconciled.",
+   "source": "Interview pp7–11; spec §§1,17.4; Figma 237:6983.",
+   "verify": "Resolve all target differences, confirm repeat-business denominator and figures with team.",
+   "bridge": "The numbers describe symptoms. The people explain why those symptoms matter."
+  }
+ },
+ {
+  "n": "13",
+  "act": "Look Behind The Scenes",
+  "title": "Many hands. One relationship.",
+  "f": {
+   "copy": "Sales is the primary internal point of contact. Design, costing, sourcing, production and leadership support the work that the customer experiences as one relationship.",
+   "detail": "Primary internal user: sales/retail. Direct collaborators: design, costing, sourcing, production and vendor management. Oversight: management/founder. Additional operational roles explored later: marketing, administration and finance-related activities. Indirect beneficiary: customer.",
+   "assets": "FigJam stakeholder map, EA2 p7, specification roles.",
+   "comp": "Code an SVG ecology with customer and sales at center; direct collaborators and oversight around them; external partners clearly distinct.",
+   "motion": "Connect nodes on scroll; focusable role details with text equivalent.",
+   "why": "Distinguish stakeholder ecology from access control: vendors may contribute to the business without logging into the product; the customer benefits but is not the primary application user. Show influence, frequency and information exchanges, rather than a flat org chart.",
+   "source": "FigJam stakeholder map and Stakeholder Features 72:1801; EA2 p7; spec §4.",
+   "verify": "Validate role boundaries and any vendor/finance accounts. Don't treat proposed roles as observed staff interviews.",
+   "bridge": "Sales sits at the intersection of these relationships."
+  }
+ },
+ {
+  "n": "14",
+  "act": "Look Behind The Scenes",
+  "title": "The person who has to know.",
+  "f": {
+   "copy": "A sales associate needs to remember the client, understand the piece and respond confidently, without chasing every department for the latest update.",
+   "detail": "Goals: respond accurately, maintain personal context, follow up reliably and communicate delivery commitments. Inputs: enquiry, preferences, approved design, price and progress. Outputs: recorded brief, owner, next action and client update. Friction: fragmented history and manual coordination.",
+   "assets": "Spec §4.1, stakeholder notes, actual sales overview.",
+   "comp": "Evidence-based role profile, day-in-the-life strip and JTBD sentence. Use anonymous role silhouette or no portrait; one actual task crop.",
+   "motion": "Highlight morning priorities, quote request and status query; keep role facts visible.",
+   "why": "Use a role profile or synthesized jobs-to-be-done, not an invented demographic persona. Example: When a client asks about a piece, I need the latest reliable status so I can respond without chasing several teams. Highlight frequency and urgency without claiming measured time-on-task.",
+   "source": "Spec §4.1; EA2 p7; interview pp8–11.",
+   "verify": "Confirm real employee interviews and job titles; use anonymized artifacts only.",
+   "bridge": "Other roles have very different information needs, but depend on the same records."
+  }
+ },
+ {
+  "n": "15",
+  "act": "Look Behind The Scenes",
+  "title": "Different desks. Different decisions.",
+  "f": {
+   "copy": "Each department needs different information to do its job. The workspace must preserve shared context while giving each person the actions and detail relevant to their responsibility.",
+   "detail": "Design: brief, references, versions and approvals. Costing: complete inputs, rates and authority. Sourcing: stone specs, options, certificates, expected dates. Production: approved specification, stage, blocker and delivery. Marketing: content, rights, campaign and source attribution. Management: exceptions, workload and performance.",
+   "assets": "FigJam lanes 156:1501–1525; Figma 12 role overview frames.",
+   "comp": "Role matrix: need, contributes, depends on, intended design response. Use five small real UI details; show manager vs employee distinction later.",
+   "motion": "Row-by-row fade, static accessible table underneath.",
+   "why": "Explain what each role reads, contributes and should not see. Some roles are later design proposals, not directly interviewed. Employee views support individual execution; manager views support decisions, assignment and escalation. Explicitly distinguish this distinction from verified company hierarchy.",
+   "source": "FigJam lanes 156:1501–1525; spec §§4,9; Figma 237:6923–6989.",
+   "verify": "Confirm actual staff structure, marketing/manager roles and authority boundaries.",
+   "bridge": "Now trace the work from the customer's perspective."
+  }
+ },
+ {
+  "n": "16",
+  "act": "Look Behind The Scenes",
+  "title": "Two journeys, two rhythms.",
+  "f": {
+   "copy": "A standard order follows availability, confirmation and delivery. A bespoke piece can require consultation, revisions, costing, sourcing and manufacture before it is ready.",
+   "detail": "Standard Atelier: discover, enquire/check stock, confirm, pay, QC, dispatch. Bespoke: consultation, brief, design options, revisions, costing/approval, advance, sourcing/production, QC, delivery and aftercare. Actual sequence can vary by order.",
+   "assets": "Interview, master research, official Atelier and bespoke imagery.",
+   "comp": "Parallel journey ribbons, with milestone icons, responsibilities and reported lead times. Loop back from revisions; note real order sequence may vary.",
+   "motion": "Scroll draws both routes; no falsely exact duration per stage.",
+   "why": "Use the interview to contrast complexity. Include customer expectation of timely and personal information, especially when material availability changes. Do not imply every Atelier order is stocked or every bespoke order follows a fixed order of approvals. Mark journey stages as synthesized from interview notes.",
+   "source": "Interview pp7–11; Master research §§3,10.",
+   "verify": "Confirm sequence of costing, advance and design approval in real process.",
+   "bridge": "These journeys rely on a complex existing ecology of tools."
+  }
+ },
+ {
+  "n": "17",
+  "act": "Look Behind The Scenes",
+  "title": "The tools exist. The connections don't.",
+  "f": {
+   "copy": "The business already uses Synergix, Shopify, Tally, Excel, Google Sheets and personal communication channels. Manual coordination bridges information that those systems do not seamlessly share.",
+   "detail": "Synergix: ready stock, pricing, sales, reporting and CRM being developed. Shopify: storefront. Google Sheets: WIP, client orders and external job workers. Excel: follow-ups and manual consolidation. Tally: accounting. WhatsApp, calls and email: coordination.",
+   "assets": "Interview pp8–10; EA2 p5; tool logos only approved/licensed.",
+   "comp": "Dark teal ecology: real tool names in nodes; dashed manual edges around sales; label which records live where. No integration logos implied as partnerships.",
+   "motion": "Highlight one tool edge at a time, then show all edges; keyboard-accessible legend.",
+   "why": "Explain where information is re-entered and where teams must request an update. Do not frame ERP as broken; the stakeholder reported disconnected integration. The product may act as a coordination layer; final sources of truth must be validated. A separate attendance system was mentioned but not central to the core problem.",
+   "source": "Interview pp8–10; EA2 p5; spec §§1,3.",
+   "verify": "Confirm exact data owners and current integration status. Do not include sensitive records.",
+   "bridge": "The next map shows where that fragmentation becomes work."
+  }
+ },
+ {
+  "n": "18",
+  "act": "Look Behind The Scenes",
+  "title": "Where the thread starts to fray.",
+  "f": {
+   "copy": "Every transfer of a brief, a price or a status update can introduce effort. The service blueprint makes those handoffs visible across frontstage and backstage work.",
+   "detail": "Frontstage: customer and sales. Backstage: design, costing, sourcing, production/vendor, QC and management. At each stage record the information created, destination, channel and likely friction. Key moments: enquiry capture, design feedback, quote request, stone delay, production update.",
+   "assets": "FigJam lanes, research synthesis 53:1562, interview pp8–11.",
+   "comp": "Wide code-rendered service blueprint with customer, sales, design, costing/sourcing, production and tools rows; highlight five handoffs. Desktop horizontal pan via ordinary scrolling or static fit; mobile stacked cards.",
+   "motion": "Optional pinned stage progression with natural exit; no forced scroll trapping.",
+   "why": "Build the blueprint from the documented interview and clearly mark reconstructed details. Example: pricing older catalogue items requires current material costs; production updates reside in a head-office sheet. Explain client-side waiting as a consequence of backstage dependencies, not individual failure.",
+   "source": "Interview pp8–11; FigJam lanes and research synthesis 53:1562; EA2 pp9–12.",
+   "verify": "Verify with operational teams, including exact ownership and direction of updates.",
+   "bridge": "We synthesized the research to understand strengths and risks, not just pain points."
+  }
+ },
+ {
+  "n": "19",
+  "act": "Look Behind The Scenes",
+  "title": "Protect the distinction. Reduce the friction.",
+  "f": {
+   "copy": "Our synthesis identified a strong artistic identity and personal service alongside fragmented information, manual tracking and potential scale constraints.",
+   "detail": "Strengths: artistic identity, founder authority, differentiated propositions, high-touch relationships. Weaknesses: fragmented information, manual tracking, slow responses and complex coordination. Opportunities: shared records, faster visibility and connected channels. Threats: rising expectations, sourcing uncertainty and possible scale constraints.",
+   "assets": "FigJam SWOT 3:15912 and positioning 44:1537.",
+   "comp": "SWOT as four legible quadrants with source labels plus a compact positioning map using the original axes only; no invented scores.",
+   "motion": "Reveal quadrants, not a moving chart.",
+   "why": "Use the team's real SWOT and positioning work. Treat competitive threats and founder dependency as strategic interpretations, not measured business outcomes. The key insight is the need to retain distinctiveness while making operational work more reliable.",
+   "source": "FigJam SWOT 3:15912; Positioning 44:1537; interview.",
+   "verify": "Confirm exact positioning axes, selection and rationale; separate internal evidence from industry inference.",
+   "bridge": "Rose–Thorn–Bud converts the same research into an opportunity-led design lens."
+  }
+ },
+ {
+  "n": "20",
+  "act": "Look Behind The Scenes",
+  "title": "Keep the rose. Address the thorn. Grow the bud.",
+  "f": {
+   "copy": "Preserve personal relationships and craft expertise. Address the slow, disconnected coordination. Build opportunities for shared visibility, clearer ownership and faster responses.",
+   "detail": "Rose: strong personal service, differentiated products, skilled teams and existing tools. Thorn: slow pricing, manual leads, WIP fragmentation, repeated updates and sourcing uncertainty. Bud: one customer view, lead ownership, shared production status, faster pricing and management visibility.",
+   "assets": "FigJam Rose 3:671, Thorn 3:675, Bud 3:679.",
+   "comp": "Three-part botanical editorial composition, fine original lotus linework in the margin; three distinct text panels with actual findings. Include board fragment as evidence.",
+   "motion": "Bloom-like line drawing once, never animated text disappearance.",
+   "why": "Use the original FigJam stickies, not a generic UX method. Show a thread from each Rose to a Bud: preserve relationship by retaining preferences; preserve craftsmanship by keeping design approvals human; remove unnecessary coordination through shared status. Don't imply all Bud ideas were approved.",
+   "source": "FigJam Rose 3:671, Thorn 3:675, Bud 3:679.",
+   "verify": "Select exact sticky wording; trim only for legibility and preserve meaning.",
+   "bridge": "The synthesis points to a root problem deeper than individual tools."
+  }
+ },
+ {
+  "n": "21",
+  "act": "Define The Intervention",
+  "title": "Fragmented information. Fractured continuity.",
+  "f": {
+   "copy": "When context is dispersed, people repeat entry, chase updates and risk delayed responses. The relationship should not depend on who remembers the latest information.",
+   "detail": "Disconnected systems → repeated entry and missing shared context → manual chasing, delayed prices and incomplete visibility → slower responses and risk to commitments. A client relationship should not depend on who remembers the latest update.",
+   "assets": "Interview; EA2 problem statement; spec §3.",
+   "comp": "Cause tree with root, operational symptoms and customer consequence; distinguish reported from inferred impacts.",
+   "motion": "Connections draw from root to consequences, then remain visible.",
+   "why": "This causal map is a design synthesis, not a quantified causal study. Cite the interview for reported symptoms; describe the relationship and business risks as intended areas of improvement. Avoid claiming a revenue loss or measured staff productivity reduction.",
+   "source": "Interview pp8–11; Spec §3; EA2 p5.",
+   "verify": "Validate whether specific root causes are actually due to integration or process ownership.",
+   "bridge": "This is the challenge we chose to address."
+  }
+ },
+ {
+  "n": "22",
+  "act": "Define The Intervention",
+  "title": "Connect the work. Keep the relationship human.",
+  "f": {
+   "copy": "How might we bring scattered client, order, pricing and production information into one clear place, so teams respond faster and see problems earlier, without automating the human relationship?",
+   "detail": "The store and sales team handle enquiries, bespoke briefs, volatile material prices and outsourced production through disconnected tools. This contributes to manual follow-ups, 24–48-hour price responses and limited WIP visibility. How might we bring scattered client, order, pricing and production information into one clear place, so the team responds faster and sees problems earlier, without automating the human relationship?",
+   "assets": "Figma 12:2; EA2 p5; spec §3.",
+   "comp": "Full-bleed deep teal with subtle authentic green pattern in outer third; oversized ivory HMW text; problem summary and scope anchor below.",
+   "motion": "Gentle opacity reveal, no parallax on text.",
+   "why": "Use the established Figma/EA2 problem statement. Shorten the body only for readability, preserve the HMW wording. Explain the tension between operational speed and personal luxury; that is the decision filter for every subsequent slide.",
+   "source": "Figma 12:2; EA2 p5; Spec §3.",
+   "verify": "Confirm final signed-off problem statement wording.",
+   "bridge": "A good problem statement also tells us what not to solve."
+  }
+ },
+ {
+  "n": "23",
+  "act": "Define The Intervention",
+  "title": "A clear brief needs clear boundaries.",
+  "f": {
+   "copy": "Our intervention is an internal, desktop-first workspace for the Fort store and office. It supports coordination, not autonomous creative judgement or a replacement public storefront.",
+   "detail": "In scope: office and Fort store; desktop-first internal web app; client, lead, quote, design, sourcing, production and shared operational visibility; role permissions. Outside core scope: autonomous design recommendations, automated personal advice, public storefront redesign, unverified production integrations and rollout beyond the pilot.",
+   "assets": "Spec §§17–18; FigJam 156:1847; stakeholder notes.",
+   "comp": "Two columns: in scope / outside core scope, dependency strip for permission, data, adoption and integrations. Minimal orange rule.",
+   "motion": "Static content; animate only accent rule.",
+   "why": "Clarify conceptual integration versus replacing Synergix/Tally. The later designs include marketing, invoicing, certificates, leave/cover and other extensions; categorize as approved, demo, or proposed after team confirmation. Design decisions remain human.",
+   "source": "Spec §§17–18; FigJam 156:1847; interview p11.",
+   "verify": "Confirm pilot boundary, modules added after October and whether any features are client-approved.",
+   "bridge": "Within those boundaries, we translated research into opportunities."
+  }
+ },
+ {
+  "n": "24",
+  "act": "Define The Intervention",
+  "title": "Every feature has a reason to exist.",
+  "f": {
+   "copy": "The features emerge from observed friction: fragmented client history, manual follow-ups, slow pricing, separate production updates and uncertain sourcing.",
+   "detail": "Scattered client data → unified profile. Manual follow-ups → lead owner, next action and tasks. Pricing delay → structured costing requests. WIP separation → linked piece record. Stone uncertainty → sourcing status and risk visibility. Reporting consolidation → role-specific management views.",
+   "assets": "FigJam stakeholder features 72:1801, 67:1866; spec and interview.",
+   "comp": "Research insight → need → proposed response matrix, six rows. Link each row to its later feature section with accessible anchors.",
+   "motion": "On hover/focus highlight the matching row and destination; normal links work without JS.",
+   "why": "Explain the evidence → need → requirement → interface → validation chain. Use the board's stakeholder feature priorities: one client profile, unified enquiries, lead tracker, piece view, production, quoting, sourcing and delivery tracking high; briefs, approval history, stock and sales overview medium. These are team priorities, not statistical scores.",
+   "source": "FigJam Stakeholder Features 72:1801 and 67:1866; Spec §§4–5; interview.",
+   "verify": "Confirm priorities with original team; identify features not built.",
+   "bridge": "We explored possible responses before settling on the architecture."
+  }
+ },
+ {
+  "n": "25",
+  "act": "Define The Intervention",
+  "title": "The idea is bigger than the dashboard.",
+  "f": {
+   "copy": "We explored shared client views, unified enquiry capture, piece-level visibility, departmental dashboards and controlled data entry. Not every explored idea became part of the core solution.",
+   "detail": "Ideas included a unified inbox, shared customer profile, lead and follow-up tracking, a piece-level view, sourcing and delivery status, import workflows, department-specific dashboards and a proposed gamification flow. Compare alternatives by user value, business value, feasibility and human-service alignment.",
+   "assets": "FigJam 156:1561,1573,1621 and stakeholder feature map.",
+   "comp": "Collage of authentic sticky notes and three concept families; selected / explored / validation needed tags. Gamification explicitly unapproved, imports provisional.",
+   "motion": "Reveal selected branch after alternatives; no invented voting scores or discarded concepts.",
+   "why": "Show actual FigJam branches and sketch artifacts. Explain any decision between dashboard-only, workflow-specific tools and connected workspace as retrospective comparison unless documented at the time. Gamification is explicitly proposed/not approved, with rewards undefined; do not imply it was selected or implemented.",
+   "source": "FigJam Stakeholder Features, 156:1561, 156:1573, 156:1621; spec §18.",
+   "verify": "Ask team which concepts were actually considered, rejected, and why; get sketches.",
+   "bridge": "The strongest response was a system for connected work."
+  }
+ },
+ {
+  "n": "26",
+  "act": "Define The Intervention",
+  "title": "Prioritize what unblocks the work.",
+  "f": {
+   "copy": "Shared records and clear responsibilities form the foundation. Clienteling, enquiries, design, pricing, sourcing and production form the core. Risk and management visibility build on them.",
+   "detail": "Foundation: shared IDs, role-aware access, reliable records. Core: clients, enquiries, tasks, quotes, design, sourcing and production. Intelligence: risks, commitments, manager oversight. Extensions: marketing, delivery/aftercare, invoicing, certificates, leave/cover and controlled imports where approved. Deferred: unvalidated automation or rewards.",
+   "assets": "FigJam priority list; spec §§14,17,18; Figma.",
+   "comp": "Layered hierarchy diagram, high/medium as documented, foundational/core/intelligence/extension as editorial grouping. Show defer column.",
+   "motion": "Layers slide into place without obscuring text.",
+   "why": "Make priorities explicit. Use documented high/medium stakeholder feature priorities rather than claiming MoSCoW was formally used. Explain dependencies: an analytics view is only meaningful if records and status definitions are reliable. Show what is design-only versus functional demo versus future.",
+   "source": "FigJam stakeholder feature priorities; Spec §§14,17,18; Figma overview and Sales Employee frames.",
+   "verify": "Team to provide latest feature status table and exclusions.",
+   "bridge": "Together these capabilities define a coherent product proposition."
+  }
+ },
+ {
+  "n": "27",
+  "act": "Define The Intervention",
+  "title": "One workspace, many ways of working.",
+  "f": {
+   "copy": "Atelier OS is designed to connect client relationships, design decisions, pricing, sourcing, production and operational visibility through shared records.",
+   "detail": "Atelier OS is a role-based internal workspace designed to connect client relationships, design decisions, pricing, sourcing, production and operational visibility through shared records. It supports the people who deliver luxury rather than replacing their judgement.",
+   "assets": "Spec, FigJam shared record 156:1591; initial HTML prototype.",
+   "comp": "Sculptural faceted gem diagram, six role labels around one shared core; only conceptual imagery generated, actual product visible below.",
+   "motion": "Facets join on scroll; labels remain static and selectable.",
+   "why": "Describe the design shift from isolated dashboard to shared workspace. Explain the three intended outcomes: continuity of context, clarity of responsibility and earlier visibility of exceptions. This is the proposed value, not measured impact. Preserve the name and language once team agrees.",
+   "source": "Spec §§1,5,6; FigJam shared piece 156:1591; demo.txt.",
+   "verify": "Confirm the final one-sentence product description and scope.",
+   "bridge": "To keep the experience aligned, define the principles that govern its design."
+  }
+ },
+ {
+  "n": "28",
+  "act": "Define The Intervention",
+  "title": "Less chasing. More considered decisions.",
+  "f": {
+   "copy": "The experience should surface what needs attention, preserve human approvals and make uncertainty explicit. It should not replace personal advice, expose everyone's information or reward decorative metrics.",
+   "detail": "Do: surface next actions; share context; respect role boundaries; use explicit status; preserve human approval; use familiar interaction patterns. Don't: auto-decide design, send unapproved client messages, show everyone everything, prioritize decorative analytics, or hide uncertainty in progress indicators.",
+   "assets": "Spec §§16–17; interview p11; EA2 components.",
+   "comp": "Paired do/don't strips with examples from actual interface where available; line icons not emoji.",
+   "motion": "Static paired comparison with focusable detail links.",
+   "why": "Tie every principle to an interface choice. Example: ownership + due date rather than a generic notification; approval state and version rather than a single ambiguous progress number; neutral language for empty states. Brand warmth is balanced with usable hierarchy and contrast.",
+   "source": "Interview p11; Spec §§16–17; Figma navigation/components.",
+   "verify": "Confirm client-facing automation boundaries and design standards.",
+   "bridge": "These principles become concrete through the product architecture."
+  }
+ },
+ {
+  "n": "29",
+  "act": "Design The Architecture",
+  "title": "One application. Multiple perspectives.",
+  "f": {
+   "copy": "The proposed architecture brings records into a shared workspace while access and responsibilities determine what each role sees and edits. Existing enterprise systems remain integration candidates until validated.",
+   "detail": "One login and shared operational records; role and permissions determine landing page, navigation, editable fields and visible context. Existing Synergix, Shopify, Tally and spreadsheets are external sources or integration candidates. Data capture may be manual, import-based or integrated, subject to verification.",
+   "assets": "Spec §§5–8; FigJam 156:1545,156:1561,156:1591; demo.",
+   "comp": "SVG architecture with role layer, shared core, external systems dashed boundary. Explicit conceptual architecture caption.",
+   "motion": "Layer reveal, no simulated network status or integration claims.",
+   "why": "Explain conceptually how this avoids parallel apps and improves handoffs. Do not claim working APIs, backend security or real-time production integration. The Figma board identifies provisional import/inbox concepts; distinguish designed user experience from actual data architecture.",
+   "source": "Spec §§5–8; FigJam 156:1545, 156:1561, 156:1591; demo.txt.",
+   "verify": "Confirm actual stack, authentication model, database and integration implementation if the team wants technical claims.",
+   "bridge": "The shared record model is the foundation of the experience."
+  }
+ },
+ {
+  "n": "30",
+  "act": "Design The Architecture",
+  "title": "The piece carries its history.",
+  "f": {
+   "copy": "A client connects to enquiries and quotes; a piece connects to design, sourcing, production and delivery. Linked records are intended to preserve context without duplicate departmental copies.",
+   "detail": "Client → enquiries, quotes, conversations and pieces. Enquiry → quote(s). Quote → order/piece(s). Piece → design brief, versions, approvals, gemstones, stage, commitment and notes. Tasks and audit entries attach to the relevant records. Departments own their fields, not isolated copies.",
+   "assets": "FigJam shared record; spec §§5,13; Figma client and enquiry.",
+   "comp": "Code an entity relationship diagram with exact object labels, cardinalities only where documented; provide readable textual equivalent.",
+   "motion": "Progressive emphasis on client → enquiry → piece; all nodes accessible.",
+   "why": "Use the spec's entity model. Explain why Client and Piece are key anchors: sales navigates from relationship to order; production/sourcing work at piece level. A gemstone delay affects a linked piece and may surface at the client level. Add entities only if confirmed by current design.",
+   "source": "Spec §§5,13; FigJam 156:1591; Figma 652:15081, 747:27766.",
+   "verify": "Confirm entity names, cardinality, identifiers and owner fields against prototype.",
+   "bridge": "Now turn these relationships into a navigable product."
+  }
+ },
+ {
+  "n": "31",
+  "act": "Design The Architecture",
+  "title": "Navigation follows the work.",
+  "f": {
+   "copy": "The workspace separates daily priorities, relationships and operations. Additional modules appear according to role and responsibility.",
+   "detail": "Workspace: overview, my work/tasks, commitment risk. Relationships: clients, enquiries, appointments, quotes. Operations: pieces/orders, delivery/aftercare. Finance and other modules appear where permitted. Employee/manager views vary by role.",
+   "assets": "EA2 pp9–12, Figma sidebar 438:19439; spec §9.",
+   "comp": "Real sidebar PNG at readable size plus annotated branching IA; compare two role navs and overview/detail relationship.",
+   "motion": "Scroll highlight each navigation group; mobile accordion with native disclosure.",
+   "why": "Use latest Figma navigation, not only October IA. Show the global architecture and one expanded Sales branch, then indicate other role-specific branches. Explain stable object links versus contextual navigation. Full sitemap stays in appendix so the main slide remains legible.",
+   "source": "EA2 pp9–12,21; Figma 438:19439; Spec §9; FigJam role flow.",
+   "verify": "Inventory every final route and reconcile IA with working demo.",
+   "bridge": "The same information architecture must respect very different permissions."
+  }
+ },
+ {
+  "n": "32",
+  "act": "Design The Architecture",
+  "title": "Shared context is not unrestricted access.",
+  "f": {
+   "copy": "The employee needs their work; the manager needs decisions and exceptions. Costing requires authorized financial inputs, while sensitive customer fields require appropriate boundaries.",
+   "detail": "Employees: own work and permitted records. Managers: team queues, workload, approvals and exceptions. Costing: authorized pricing. Founder: high-level oversight and permitted drill-down. Sensitive client fields and financial information should be restricted by role; status changes should be attributable.",
+   "assets": "FigJam provisional matrix 156:1641; Figma 687:21586, role frames.",
+   "comp": "Readable provisional role permission matrix and two role record examples; mark proposed permissions vs verified implementation.",
+   "motion": "Switch between employee/manager examples using labeled buttons; static fallback.",
+   "why": "The older specification had six roles; later Figma has employee/manager pairs for sales, design, sourcing, production and marketing plus costing and founder. Admin is described in demo instructions; do not infer its permissions. Permissions matrix remains provisional pending business approval and backend verification.",
+   "source": "Spec §§7–9; FigJam 156:1545, 156:1641; Figma 687:21586 and 237 series.",
+   "verify": "Confirm each role, edit rights, approval authority, admin and actual authorization tests.",
+   "bridge": "A role-based system must make the handoff explicit."
+  }
+ },
+ {
+  "n": "33",
+  "act": "Design The Architecture",
+  "title": "A handoff should leave a trace.",
+  "f": {
+   "copy": "A shared record, responsible owner and next action make a handoff understandable. Missing inputs, design changes, stone delays and QC rework need visible exceptions.",
+   "detail": "Illustrative sequence: capture enquiry → confirm brief → design versions/approvals → costing and quote → order/piece → sourcing → production/QC → delivery/aftercare. Exceptions: missing inputs, revision requested, delayed stone, QC rework or changed commitment. Each exception needs a responsible owner and traceable update.",
+   "assets": "FigJam lanes and shared record; spec §§11–13.",
+   "comp": "Code to-be swimlanes with two branching exceptions; use exact business-stage names from sources, note proposed flow.",
+   "motion": "Step through stages via scroll or next/previous buttons; avoid automatic execution claims.",
+   "why": "Explain the future-state workflow against as-is blueprint. Some activities overlap; actual stage order/permissions require validation. Do not say the system detects risks automatically unless the demo logic confirms it. Design should make status uncertainty visible.",
+   "source": "FigJam lanes 156:1501–1525, 156:1591; Spec §§11–13; interview.",
+   "verify": "Confirm real stage sequencing, risk rules and human approval steps.",
+   "bridge": "What happens when information enters from existing tools?"
+  }
+ },
+ {
+  "n": "34",
+  "act": "Design The Architecture",
+  "title": "Clarity starts at capture.",
+  "f": {
+   "copy": "Useful records need reliable fields, source information and clear ownership. Manual capture, controlled imports and proposed inbox concepts must handle duplicates, missing information and permissions.",
+   "detail": "Capture paths: manual entry, upload, controlled CSV import and proposed/mock unified inbox. Validate required fields, formats, duplicates, source, timestamp and permissions. Preview and reconcile exceptions before accepting imports. Keep existing records linked rather than creating duplicate clients.",
+   "assets": "Figma 265:12192; FigJam import 156:1573 and validation; spec.",
+   "comp": "Actual capture form, validation annotation; CSV import flow as provisional diagram, not fake UI. Highlight required vs optional fields.",
+   "motion": "Focusable hotspots reveal explanations; no hidden essential copy.",
+   "why": "The FigJam board explicitly labels CSV import as to validate, and authorized importer only. Treat it as proposed architecture unless demo evidence proves otherwise. Explain data provenance, record ownership, audit history and migration risk. No sensitive real records in prototype or exported slides.",
+   "source": "FigJam 156:1561, 156:1573, 156:1847; Figma 265:12192; Spec §§7,13,18.",
+   "verify": "Confirm supported imports, mapping, duplicates, rollback, source of truth and data privacy.",
+   "bridge": "With the architecture clear, we could design the actual experience."
+  }
+ },
+ {
+  "n": "35",
+  "act": "Develop The Experience",
+  "title": "Structure before ornament.",
+  "f": {
+   "copy": "We explored how a fixed workspace shell, navigation, priority information and detail pages could make a complex day of work understandable before refining the visual language.",
+   "detail": "Early layouts explored a fixed workspace shell, role-filtered navigation, search, metrics, task lists, client/piece records and stage boards. Wireframes establish reading order, primary actions and the relationship between overview and detail before visual styling.",
+   "assets": "Original HTML, Figma FIRST DRAFT 366:13247, genuine wireframes EA2.",
+   "comp": "Three authentic stages, matched crop and scale. Show reading order, task priority, global nav; date/sequence only if verified.",
+   "motion": "Crossfade comparison using a slider or explicit buttons, with both states available.",
+   "why": "Use the initial HTML prototype as an early interaction artifact, not necessarily the first design or a low-fidelity sketch. EA2 includes IA and prototype screens; get original wireframes from team if separate. Show actual sequence of design versions instead of fabricating low-fidelity screenshots.",
+   "source": "FK_World_SaaS_Dashboard.html; Spec §§14–15; Figma FIRST DRAFT 366:13247; EA2 pp38–77.",
+   "verify": "Confirm chronology, wireframe assets and who designed which version.",
+   "bridge": "Once the information structure worked, we explored how it should feel."
+  }
+ },
+ {
+  "n": "36",
+  "act": "Develop The Experience",
+  "title": "A warmer direction.",
+  "f": {
+   "copy": "Founder feedback prompted a shift from maroon to orange. The team also explored the balance of expressive imagery and restrained iconography, refining the visual vocabulary across the product.",
+   "detail": "Show actual explorations of orange framing, teal headers, maroon accents, gradients and compositions. Founder feedback shifted the accent from maroon to orange; the team spent time finding the icon pack and balancing imagery with functional iconography. Evaluate legibility, density, contrast and brand expression.",
+   "assets": "User-confirmed founder feedback; EA2 pp69–77; Figma 401:14913–530:17627 and original icon explorations.",
+   "comp": "Before/after palette, real paired screens, small icon pack exploration; label maroon as earlier only. Discuss density, contrast and legibility as rationale, not invented feedback.",
+   "motion": "Use optional before/after scrub, and static side-by-side on reduced motion.",
+   "why": "EA2 pp69–77 explicitly show Trial & Error. Use actual variants and critique trade-offs. Earlier feedback noted lowercase, emoji use, overlap, gradients and generic AI appearance; identify actual fixes or future refinements rather than asserting all are resolved. Explain why visual restraint serves daily work.",
+   "source": "EA2 pp69–77; Figma FIRST DRAFT and Sales Employee 01–04; prior project feedback as user-provided context.",
+   "verify": "Confirm selected visual direction, which drafts were rejected and why.",
+   "bridge": "The selected language should feel recognizably connected to Farah Khan World."
+  }
+ },
+ {
+  "n": "37",
+  "act": "Develop The Experience",
+  "title": "Crafted clarity.",
+  "f": {
+   "copy": "Ivory creates breathing room. Teal lends structure. Orange adds warmth. The house's floral, architectural and gemstone language becomes an editorial vocabulary rather than decoration on every screen.",
+   "detail": "Ivory, teal and orange are the current editorial direction. Use architectural geometry, craftsmanship, actual green Figma print, original lotus/Aayat assets where authorized and colour-rich jewellery. Maroon appears only in the historical comparison.",
+   "assets": "Generated reference moodboard; exact green pattern from Figma header; official Aayat and lotus page assets.",
+   "comp": "Large material board: actual pattern, approved product photography, palette, line motif, image crops and UI panel. Generated texture labeled editorial art.",
+   "motion": "Texture tile reveal once, no endless carousel.",
+   "why": "The moodboard is a design reference, not a final token specification. Keep actual UI captures as the main visual source; brand photography provides texture, not an excuse for decorative ornament. Teal and orange should be distinctive across the case study; burgundy supports emphasis and status only as appropriate.",
+   "source": "EA2 pp14,16,21,32,38,47,70,74; Figma color 51:16173, typography 149:61647.",
+   "verify": "Confirm exact final tokens, font names, imagery permissions and deck direction.",
+   "bridge": "Translate the mood into usable design foundations."
+  }
+ },
+ {
+  "n": "38",
+  "act": "Develop The Experience",
+  "title": "Hierarchy is a kind of hospitality.",
+  "f": {
+   "copy": "A clear reading order makes complexity feel manageable. Typography, spacing, contrast and meaningful colour help users distinguish urgent work from supporting detail.",
+   "detail": "Warm neutral surfaces establish calm; teal organizes analytical/operational emphasis; orange carries brand warmth. Typography separates editorial headings from interface copy, numeric values and metadata. Verify actual product tokens; no maroon in the current editorial palette.",
+   "assets": "Figma colour 51:16173, type 149:61647; EA2 pp14,16.",
+   "comp": "Actual token sheet and annotated hierarchy on real dashboard; proposed web palette separate from extracted product tokens. Show display, body, data and label specimens.",
+   "motion": "Highlight primary/secondary/tertiary groups with accessible controls.",
+   "why": "EA2 shows Source Serif 4 and Poppins; October spec recommended clean sans-serif UI, so verify latest token and type assignments. The exact final hex values must come from Figma. Define semantic roles separately from brand palette; status should not rely on color alone.",
+   "source": "EA2 pp14,16; Spec §16; Figma 51:16173 and 149:61647.",
+   "verify": "Export final color variables, type styles, spacing/grid and check contrast; avoid inventing values.",
+   "bridge": "These foundations are expressed through reusable components."
+  }
+ },
+ {
+  "n": "39",
+  "act": "Develop The Experience",
+  "title": "One language, many interactions.",
+  "f": {
+   "copy": "Reusable components establish a familiar vocabulary for actions, ownership, status and feedback. The same patterns should behave consistently across workspaces.",
+   "detail": "Navigation, buttons, input controls, tables, cards, tabs, status chips, alerts, progress, loaders, avatars, file icons, charts and empty states. Components communicate action, ownership, status and feedback. Establish consistent default, hover, focus, disabled, loading, error and success states where designed.",
+   "assets": "Figma buttons 13:3239, badges 104:19360, alerts 104:19430, cards 52:63617, charts 67:24995; EA2.",
+   "comp": "Component specimen gallery: authentic exports with individual anatomy captions, variants and usage examples; only show documented states, missing states labeled recommended.",
+   "motion": "Interactive specimen tabs with keyboard control; code only demonstrative elements, not product functionality.",
+   "why": "Do not catalogue every generic UI-kit asset. Select components that solve jewellery workflow needs: risk flags, quote states, client rows, task cards, stage timeline and approval history. Distinguish custom components from reused library assets and identify accessibility checks as planned unless tested.",
+   "source": "EA2 pp18–36; Figma 13:3239, 104:19360, 104:19430, 52:63617, 67:24995; Spec §15.8.",
+   "verify": "Confirm custom vs library, license/attribution, actual states and accessibility QA.",
+   "bridge": "The way we built and evaluated the product matters as much as the output."
+  }
+ },
+ {
+  "n": "40",
+  "act": "Develop The Experience",
+  "title": "AI accelerated exploration. People shaped the decisions.",
+  "f": {
+   "copy": "AI-assisted work supported the prototype draft and meeting documentation. The team directed the visual and strategic choices, including founder-led colour refinement and icon selection. Exact tool contributions and implementation details require confirmation.",
+   "detail": "Documented Gemini meeting notes; stakeholder reports AI-generated model photos, not live virtual try-on; team describes prototype draft as AI-assisted. Exact tools and human edits require confirmation. Claude/Codex case-study production is proposed, not historical evidence.",
+   "assets": "Gemini meeting notes, team-reported AI-assisted draft, user feedback. No fabricated prompt logs.",
+   "comp": "Three-column input / human review / outcome, genuine artifacts only. Separate historical use from proposed Claude/Codex case-study production. Add team confirmation note.",
+   "motion": "Static evidence cards; no invented tool logos or output comparisons.",
+   "why": "Separate AI used by the jewellery business from AI used by the student team and from AI features inside the product. Do not claim ChatGPT, Gemini, Codex, Claude or other tools were used at specific stages without team confirmation. State human review, source checks, privacy, synthetic data and design decisions. No autonomous customer recommendations.",
+   "source": "Meeting notes cover and p8; demo.txt; user-described draft; FigJam evidence convention.",
+   "verify": "Team to provide tool names, prompts, dates, outputs, edits, coding responsibilities and AI disclosure policy.",
+   "bridge": "Now reveal the product those decisions helped shape."
+  }
+ },
+ {
+  "n": "41",
+  "act": "Bring The House Together",
+  "title": "Meet Atelier OS.",
+  "f": {
+   "copy": "A connected internal workspace for the people behind every jewel, designed to make client context, responsibilities and commitments easier to navigate.",
+   "detail": "Designed to connect client context, operational commitments and departmental responsibilities in one experience. The interface is role-aware; the records are intended to remain connected. This is a functional prototype draft and design proposal.",
+   "assets": "Approved final dashboard PNG, official jewellery hero, Figma overview frames.",
+   "comp": "Full-width dramatic product reveal on ivory/teal architectural stage. Real interface dominates; one jewellery image as a complementary accent, not an overlay obscuring UI.",
+   "motion": "Subtle product elevation and title reveal; zoom dialog for high-res screenshot.",
+   "why": "Show the strongest actual dashboard as product hero. Keep the language about intended capability; don't claim production deployment. The reveal must use approved final design, not a reconstructed generic dashboard. The reader should recognize the brand and immediately understand the product category.",
+   "source": "EA2 pp38–68; Figma 401:14913 and 237 series; demo.txt.",
+   "verify": "Select the current final hero, check live version and synthetic data label.",
+   "bridge": "One shared product does not mean one identical dashboard."
+  }
+ },
+ {
+  "n": "42",
+  "act": "Bring The House Together",
+  "title": "The same house. Twelve perspectives.",
+  "f": {
+   "copy": "Employee views emphasize assigned work and next actions. Manager views emphasize workload, decisions and exceptions. Costing and founder views address different levels of operational context.",
+   "detail": "Employee dashboards focus on own work, pending actions and context. Manager dashboards focus on queues, assignments, approvals, exceptions and workload. Costing focuses on pricing requests; founder view on house-wide oversight. Later Figma shows 12 editable overview frames: five employee/manager pairs, costing and founder.",
+   "assets": "Figma 237:6923,6929,6935,6941,6947,6953,6959,6965,6971,6977,6983,6989.",
+   "comp": "12 overview PNGs grouped into five employee/manager pairs plus costing/founder. Two-column editorial gallery, click to inspect each at original resolution. Distinguish Figma from live capture.",
+   "motion": "Filter by department with native buttons; no automatic carousel; keyboard and touch support.",
+   "why": "Explain why role specificity reduces cognitive load and protects sensitive information. Contrast Sales Employee vs Sales Manager and Design Employee vs Design Manager. The demo administrator is separate from these 12 design overviews. Final account inventory must be verified.",
+   "source": "Figma 237:6923,6929,6935,6941,6947,6953,6959,6965,6971,6977,6983,6989; demo.txt.",
+   "verify": "Confirm demo role list, default landing, actual permission differences and final captures.",
+   "bridge": "Start the walkthrough where the customer relationship is managed: Sales."
+  }
+ },
+ {
+  "n": "43",
+  "act": "Bring The House Together",
+  "title": "Designing the first five minutes.",
+  "f": {
+   "copy": "A salesperson needs to understand overdue follow-ups, today's priorities, enquiries and quotes before diving into the details. The dashboard puts workload and action in the same context.",
+   "detail": "Overdue follow-ups, due today, new enquiries and quotes to action give immediate workload context. My tasks, appointments, enquiry overview and quote/piece information support the next action. Quick actions let the salesperson create an enquiry, note, appointment or request a quote.",
+   "assets": "Figma 237:6923; 401:14913, 487:12776, 518:15131, 530:17627; EA2 p38.",
+   "comp": "Full real dashboard; three to five magnified crops for greeting/metrics, tasks, appointments, pipeline, quick actions. Numbered anchors, captions explain why each is placed there.",
+   "motion": "Scroll-led focus on crop sequence; user can inspect full frame anytime.",
+   "why": "Figma Sales Employee overview and draft show the actual hierarchy; numbers are synthetic demo data. Explain why action-led metrics appear before passive analytics. Reading order: urgent counts → tasks/commitments → relationship pipeline → detailed records. Validate what the user sees at typical viewport height.",
+   "source": "Figma 237:6923; 366:13247; 401:14913–530:17627; EA2 p38.",
+   "verify": "Confirm selected iteration, scroll behavior, actual widget order and click behavior.",
+   "bridge": "The overview becomes useful when priorities can turn into work."
+  }
+ },
+ {
+  "n": "44",
+  "act": "Bring The House Together",
+  "title": "A task with a name and a next step.",
+  "f": {
+   "copy": "Ownership, due dates, linked work, priority and status make the next action easier to identify. List and board views support different scanning needs.",
+   "detail": "A task record should make owner, department, due date, priority, status and linked enquiry/piece easy to scan. List and board views support different ways of working. States visible in EA2 include Open, In Progress, Awaiting Approval and Done.",
+   "assets": "Figma 558:22443, 656:17476/17952/18656/18986, 558:25355, 788:29201.",
+   "comp": "Task table and board paired; zoom exact task modal fields and status. Explain scan vs stage grouping; label designed states.",
+   "motion": "Toggle list/board with real PNG swaps; not simulated task completion.",
+   "why": "Use actual task screens and card variants. Explain list view for scanning deadlines and board view for movement across states; don't assert drag/drop unless verified. Show linked context and how completing or reassigning a task is communicated. Empty state should be explicit and useful.",
+   "source": "Figma 558:22443, 656:17476–18986, 558:25355, 788:29201; EA2 pp21–23.",
+   "verify": "Verify task actions, reassignment authority, board behavior and state transitions.",
+   "bridge": "Tasks tell us what to do. Risk tells us what might go wrong."
+  }
+ },
+ {
+  "n": "45",
+  "act": "Bring The House Together",
+  "title": "See the risk before the promise is broken.",
+  "f": {
+   "copy": "A missing stone, certificate or approval can change a delivery commitment. The Risk Radar concept brings the affected piece, reason, owner and next action into view.",
+   "detail": "Expose the affected client or piece, reason, due date/commitment, responsible team and next action. A sourcing delay, missing certificate or overdue approval should be understandable without opening multiple tools. The salesperson remains responsible for personal communication.",
+   "assets": "Figma 652:16357; interview p11; spec §§4.3–4.4,15.8.",
+   "comp": "Dark teal feature spread, full Risk Radar and magnified real alert, linked piece crop. Code an explanatory dependency thread. Do not assert automatic risk detection.",
+   "motion": "Tap/focus three numbered details; risk logic caption remains visible.",
+   "why": "The board and specification support risk visibility; Figma includes a Risk Radar screen. Do not describe exact thresholds, predictive scoring or automated alerts until the demo logic is verified. Explain exception-first hierarchy and the difference between a risk and a confirmed delay.",
+   "source": "Figma 652:16357; Spec §§4.3–4.4,15.8; interview p11.",
+   "verify": "Confirm actual risk logic, data inputs, notifications, escalation and whether it updates across roles.",
+   "bridge": "To resolve an issue, sales first needs a complete view of the relationship."
+  }
+ },
+ {
+  "n": "46",
+  "act": "Bring The House Together",
+  "title": "Find the relationship before creating another record.",
+  "f": {
+   "copy": "A searchable directory makes client context easier to retrieve. Capture forms organize the essentials while allowing optional details and restricting sensitive fields.",
+   "detail": "The directory exposes client type, city, priority, last interaction and next follow-up. Search and filters reduce retrieval work; Add Client captures essential contact context, source, preferences and optional details. Restricted fields such as DOB require appropriate access.",
+   "assets": "Figma 652:28889, 656:30663/31805/32956/34129/36785/37395, 265:11741, 687:21586.",
+   "comp": "Directory PNG, real search/filter crop and Add Client modal; show field groups and privacy considerations. Mask any real data.",
+   "motion": "Static form anatomy with expandable annotations; no actual client submission.",
+   "why": "The original stakeholder noted clients resist long forms. Explain progressive disclosure: capture what is needed now, leave optional information unknown until appropriate, search for an existing client first. Do not assert deduplication is implemented. The demo records are synthetic.",
+   "source": "Figma 652:28889, 656:30663–37395, 265:11741, 687:21586; EA2 pp19–20,43–46; interview p8.",
+   "verify": "Confirm search/filter behavior, duplicate prevention, required fields and privacy handling.",
+   "bridge": "A directory is useful, but a client's history is where relationship continuity happens."
+  }
+ },
+ {
+  "n": "47",
+  "act": "Bring The House Together",
+  "title": "A client is more than their latest enquiry.",
+  "f": {
+   "copy": "A shared profile is designed to retain preferences, active enquiries, appointments, quotes, pieces and interaction history, so the next conversation begins with context.",
+   "detail": "A shared profile brings together identity, preferences, active enquiries, appointments, quotes, pieces, design approvals, notes and activity history where available. Quick actions preserve context when creating a new enquiry, note, appointment or quote request.",
+   "assets": "Figma 652:15081/21055/22828/23259/23648/24076/24814/25246/25659/26193/27030.",
+   "comp": "Large real profile plus three detail crops: identity/preferences, linked work, activity history. Show synthetic Aisha record consistently if verified.",
+   "motion": "Tabbed screenshot gallery using actual designed tabs; label design evidence not live interaction.",
+   "why": "Use Aisha Mehta demo profile or another approved synthetic record. Explain information hierarchy: identity and status first; relationship context next; linked objects and timeline on demand. The profile should allow sales to understand a returning client without searching messages. Avoid implying all tabs synchronize real channels.",
+   "source": "Figma 652:15081,21055,22828,23259,23648,24076,24814,25246,25659,26193,27030; EA2 pp47–52; Spec §15.",
+   "verify": "Confirm exact tabs, editable fields, linked records and conversation capture mode.",
+   "bridge": "From that client context, a new enquiry can be recorded with less repetition."
+  }
+ },
+ {
+  "n": "48",
+  "act": "Bring The House Together",
+  "title": "Give every enquiry a next action.",
+  "f": {
+   "copy": "Source, jewellery interest, brief, owner and follow-up date help the sales team maintain continuity from first contact through a decision.",
+   "detail": "Capture channel, jewellery interest, requirement, occasion, budget, business line, owner, follow-up date and next action. Track progression from New/Contacted through Consultation, Brief Confirmed, Quote Requested/Shared and decision or conversion, subject to final stage definitions.",
+   "assets": "Figma 265:12192, 732:24723, 747:25637/25967/26301/26642/27766/28164.",
+   "comp": "Capture modal and lifecycle table; magnify owner/date and stage history, display documented stages in SVG. Link to quote section.",
+   "motion": "User can step through designed states with buttons; no fake CRM writes.",
+   "why": "Use the actual Capture enquiry form; quote its prompt 'What the client described, in their words' if visible. Explain how optional fields acknowledge what is not yet discussed. Channel capture is not the same as live integration. Use pipeline labels and timestamped history rather than inventing conversion rules.",
+   "source": "Figma 265:12192, 732:24723, 747:25637–27766, 747:28164; EA2 pp53–55; interview pp8–9.",
+   "verify": "Verify lifecycle, assignment, conversion, duplicate checks and manual vs connected inbox.",
+   "bridge": "Personal service includes scheduling, not just recording a lead."
+  }
+ },
+ {
+  "n": "49",
+  "act": "Bring The House Together",
+  "title": "Coordinate the conversation. Keep it personal.",
+  "f": {
+   "copy": "Appointments bring the client, time, purpose and follow-up together. Message templates may support consistent communication, while the salesperson remains responsible for the conversation.",
+   "detail": "Appointments connect customer context, time, location or channel, purpose and follow-up. Message templates, if included, support consistent communication without automatically advising clients. The salesperson reviews and sends any client-facing communication.",
+   "assets": "Figma 776:30058, 652:17361, 652:24814.",
+   "comp": "Actual appointments and message template frames; zoom scheduling details and editable message. Caption human review boundary.",
+   "motion": "Show before/after designed message state if source exists; no sending messages.",
+   "why": "Use actual Appointments and Message Template frames. Explain the relationship between enquiry, appointment, brief and next action. Do not claim WhatsApp/calendar delivery or automated reminders unless verified. Show leave/cover only if part of actual continuity flow.",
+   "source": "Figma 776:30058, 652:17361, 652:24814; Spec §§11,17; interview p11.",
+   "verify": "Confirm scheduling controls, templates, channels, reminders, actual sending behavior and human review.",
+   "bridge": "A productive consultation must lead to a reliable quote."
+  }
+ },
+ {
+  "n": "50",
+  "act": "Bring The House Together",
+  "title": "From price on request to a clear response.",
+  "f": {
+   "copy": "Structured pricing requests bring requirements, material inputs and approval status into one place. Quote versions and next actions help keep the conversation traceable.",
+   "detail": "Sales requests pricing with complete requirements; costing reviews material and labour inputs, missing information and internal approvals; the quote is reviewed and communicated. Display quote version, status, validity, relevant amount and next action; accepted, rejected and expired states are visible in Figma.",
+   "assets": "Figma 776:30910, 789:26826/27328/27830/28332/28834/29336, 810:28951, 813:29311/29759, 815:30686, 237:6983.",
+   "comp": "Sales quote + costing dashboard at readable scale; detail versions and accepted/rejected/expired states. Report historical 24–48h baseline; conflicting targets in source note only.",
+   "motion": "Three-step designed sequence; no claim of functioning calculator or SLA achievement.",
+   "why": "Show both Sales quote list/detail and Costing overview. Explain why missing inputs must be visible before calculation. Don't claim automated price determination or live gold rates; stakeholder said vendor rates reviewed every 3–4 months. Resolve 1–2h / 3–4h / 24h target discrepancy before publishing.",
+   "source": "Figma 776:30910, 789:26826–29336, 810:28951, 813:29311, 813:29759, 815:30686, 237:6983; interview pp8–11; Spec §15.6.",
+   "verify": "Verify pricing formula, permissions, validity, version, invoice handoff and target SLA.",
+   "bridge": "A quote is not the whole bespoke journey: design decisions need continuity too."
+  }
+ },
+ {
+  "n": "51",
+  "act": "Bring The House Together",
+  "title": "Creativity needs continuity, not automation.",
+  "f": {
+   "copy": "Briefs, references, revisions and approvals are intended to preserve the designer's creative decisions and make the accepted version clear to the rest of the house.",
+   "detail": "The design employee focuses on briefs, assigned work, requested changes and missing fields. The manager sees queues, internal review, client approvals and decision needs. Sketch and CAD versions, references, feedback and approvals remain linked to the relevant piece.",
+   "assets": "Figma 237:6935, 237:6941, 652:24076; actual authorized design assets.",
+   "comp": "Design employee and manager PNG, real sketch/CAD version crop. Use real authorized sketch/CAD; never generate an official design artifact.",
+   "motion": "Version comparison with clear labels; if no matching real versions, show documented UI only.",
+   "why": "Stakeholder reported 3–4 typical design iterations; show how version and approval history can keep the accepted design clear. The platform supports humans making decisions, not AI selecting designs. Confirm difference between internal and client approval; avoid presenting a linear path if iterations loop.",
+   "source": "Figma 237:6935,6941, 652:24076; FigJam Design lane 156:1507; interview pp8–10.",
+   "verify": "Confirm CAD/file uploads, version ownership, approval authority, comments and actual functionality.",
+   "bridge": "Once the design is understood, the materials must be secured."
+  }
+ },
+ {
+  "n": "52",
+  "act": "Bring The House Together",
+  "title": "The right stone is not interchangeable.",
+  "f": {
+   "copy": "Sourcing requests need clear specifications, expected availability and certificate status. A delay matters because it can affect the piece and its promise.",
+   "detail": "Sourcing employee overview: open requests, delayed items, missing specifications and pending certificates. Sourcing manager: dependencies, supplier options, comparisons and approvals. Each request relates to a piece and a commitment, with specifications and expected availability.",
+   "assets": "Figma 237:6947, 237:6953; FigJam 156:1513; official gemstone detail.",
+   "comp": "Real sourcing views plus macro gemstone image from official site. Annotate specs, delay and certificate field; use SVG dependency chain.",
+   "motion": "Reveal stone → piece → commitment → owner; no fabricated stock availability.",
+   "why": "Explain gemstone uniqueness and client color expectations. A sourcing exception needs explicit specification, status, owner and expected date. Do not invent supplier ranking or automatic alternate recommendations. Keep the choice of stone and client response human.",
+   "source": "Figma 237:6947,6953; FigJam Sourcing lane 156:1513; Spec §4.4; interview pp10–11.",
+   "verify": "Verify supplier option actions, certificate status, expected dates, alerts and approval rules.",
+   "bridge": "When material dependencies are clear, production can plan against real commitments."
+  }
+ },
+ {
+  "n": "53",
+  "act": "Bring The House Together",
+  "title": "Progress without the phone call.",
+  "f": {
+   "copy": "Production views are designed to make assigned jobs, working specifications, stages, blockers and quality checks easier to understand across relevant roles.",
+   "detail": "Production employee: assigned jobs, due dates, blockers, working specification and task updates. Production manager: WIP ageing, at-risk pieces, overdue jobs, blockers and QC rework. Stage changes and notes should travel through the linked piece record.",
+   "assets": "Figma 237:6959, 237:6965; FigJam 156:1519.",
+   "comp": "Two authentic production role views, detail job card and delivery timeline. Explain estimate vs confirmation and QC rework as designed.",
+   "motion": "Step highlight across actual job card; do not animate percentage as a real update.",
+   "why": "Figma production overview shows synthetic job data and a blocker example. Explain stage/queue overview versus individual job detail; stage update ownership and QC rework need validation. Avoid presenting progress percentages as precise estimates without definition. External workshop data currently comes through head office Sheets per interview.",
+   "source": "Figma 237:6959,6965; FigJam Production lane 156:1519; Spec §§4.3,15.7; interview p10.",
+   "verify": "Confirm stages, update method, progress calculation, vendor flow, QC/rework and cross-role sync.",
+   "bridge": "The linked piece is where all of these decisions come together."
+  }
+ },
+ {
+  "n": "54",
+  "act": "Bring The House Together",
+  "title": "One piece. Many perspectives. One history.",
+  "f": {
+   "copy": "The shared piece record brings together the client, approved design, sourcing requirements, production status and delivery commitment while preserving department-owned fields.",
+   "detail": "A piece carries its client, linked quote/brief, approved design, stone requirements, stage, notes and delivery commitment. Show estimated versus confirmed dates clearly. The sales view communicates reliable status; technical teams see the fields they own.",
+   "assets": "Figma 788:29446, 825:32042, 815:31227; FigJam 156:1591.",
+   "comp": "Hero piece/order PNG with exploded but accurate feature crops; compare estimated/confirmed dates and shared ID. Distinguish technical and sales views.",
+   "motion": "Pinned optional desktop anatomy with labeled zooms; mobile normal flow.",
+   "why": "This is the core entity of the system. Explain why a separate order or piece ID allows traceability across multiple pieces for one client. Compare the same synthetic piece across two roles only if records truly match. Do not claim changes propagate until verified through demo.",
+   "source": "Figma 788:29446, 825:32042, 815:31227; FigJam 156:1591; Spec §§5,15.5.",
+   "verify": "Verify exact distinction order/piece, record links, estimated vs confirmed dates and sync.",
+   "bridge": "The relationship continues after the piece is made."
+  }
+ },
+ {
+  "n": "55",
+  "act": "Bring The House Together",
+  "title": "The promise doesn't end at dispatch.",
+  "f": {
+   "copy": "Delivery and aftercare extend relationship continuity beyond the sale. Certificates, payments and leave/cover are supporting design areas with their own status and ownership needs.",
+   "detail": "Delivery and aftercare connect fulfilment and service history to the relationship. Invoices and payments, certificates and leave/cover are supporting areas visible in later Sales Figma frames. Each deserves a clear owner, status and access boundary.",
+   "assets": "Figma 815:32560/33330, 838:32237/34690/35054/35418/36027/37510, 656:23364/24681; EA2 pp64–68.",
+   "comp": "Modular gallery of actual delivery, invoice, certificate and cover frames; show two detail panels, remaining in expandable appendix; separate designed vs verified.",
+   "motion": "Native expand/collapse for supporting modules; no payment or leave workflow claims.",
+   "why": "Describe the customer relationship beyond purchase; stakeholder discussed exchange and lifetime buyback, but don't imply policy is encoded unless demo confirms it. Invoice/payment views should not imply accounting integration. Certificate tracking and leave/cover are extensions whose approval/implementation must be confirmed.",
+   "source": "Figma listed frames; interview p9; EA2 pp64–68; Spec §§17–18.",
+   "verify": "Confirm exact actions, status definitions, finance authority, policy language, and whether extensions are in scope.",
+   "bridge": "The product also explores how demand and operational information meet."
+  }
+ },
+ {
+  "n": "56",
+  "act": "Bring The House Together",
+  "title": "The story of a piece travels further.",
+  "f": {
+   "copy": "Marketing workspaces connect content tasks, approvals, publishing dates, asset rights and campaign-related enquiries. Attribution depends on consistent, reliable data capture.",
+   "detail": "Employee dashboard: content tasks, publishing dates, pending approval and rights gaps. Manager dashboard: launch readiness, approval queue, campaign tracking and tagged enquiries. Source attribution can support learning if data is captured consistently.",
+   "assets": "Figma 237:6971, 237:6977; FigJam 156:1525/1847.",
+   "comp": "Two marketing dashboard exports and real content/rights labels; official collection imagery as visual context, not a fake campaign.",
+   "motion": "Highlight content → approval → launch; no generated marketing performance figures.",
+   "why": "Marketing is a later design direction, not a confirmed interviewed department. Explain how asset rights and approval readiness can prevent premature publishing; don't claim social publishing, spend integration, or real attribution measurement. This role extends the system beyond original sales-focused scope.",
+   "source": "Figma 237:6971,6977; FigJam Marketing lane 156:1525 and validation 156:1847.",
+   "verify": "Confirm marketing scope, approval, permissions, data sources, attribution and any active features.",
+   "bridge": "Managers and leadership need decision-ready visibility, not every operational detail."
+  }
+ },
+ {
+  "n": "57",
+  "act": "Bring The House Together",
+  "title": "A different altitude of clarity.",
+  "f": {
+   "copy": "Managers need queues, decisions and exceptions. The founder needs a broader view of the house. These are different decision levels, not simply larger dashboards.",
+   "detail": "Sales manager: unassigned leads, overdue follow-ups, quotes and stale records. Design, sourcing and production managers: queues, exceptions and approval/workload. Founder: house-wide risk, sourcing delays, overdue approvals and active pieces. Reports should support drill-down where authorized.",
+   "assets": "Figma 237:6929/6941/6953/6965/6977/6989; EA2 chart widgets.",
+   "comp": "Founder and manager hero frames, real chart/exception crops. Annotate metric, timeframe, decision and possible drill-down; synthetic data tag.",
+   "motion": "Focus chart annotations with text equivalents; no invented measured performance.",
+   "why": "Explain chart choices: bars compare categories, time trends show changes, tables support precise actions, and timelines show commitments. Synthetic demo figures are not business results. Define filter range, denominator, last updated and action for each key metric. Use a calm exception-led hierarchy.",
+   "source": "Figma 237:6929,6941,6953,6965,6977,6989; EA2 pp32–36; interview p10.",
+   "verify": "Confirm metric definitions, data source, drill-down, timeframe and whether founder permissions are verified.",
+   "bridge": "Now bring the workspaces together in a single product journey."
+  }
+ },
+ {
+  "n": "58",
+  "act": "Bring The House Together",
+  "title": "Follow the emerald thread.",
+  "f": {
+   "copy": "Return to the illustrative commission. The client's requirement connects to the brief, quote, stone, production and delivery. Each handoff is designed to carry the context forward.",
+   "detail": "Illustrative returning client commission: Sales captures a request; Design records versions; Costing reviews inputs; Sourcing tracks stone; Production flags a blocker; Sales reviews commitment and personally follows up. The manager sees the relevant exception. Use the same synthetic record throughout.",
+   "assets": "Same verified demo record where possible; Figma sales/design/costing/sourcing/production views; FigJam shared record.",
+   "comp": "Five/six real screen-state story, same synthetic Aisha/Emerald Halo Ring only if matching sources; otherwise labeled illustrative storyboard. Link to authorized prototype without credentials.",
+   "motion": "Optional scroll-driven sticky story with keyboard stepper, progress and pause; no fake live transitions.",
+   "why": "Choose one real demo record after authenticating and verify each state change. If full chain isn't functional, present a clickable path or designed sequence and label transitions simulated. A narrative journey is stronger than cycling through disconnected dashboards. Record a backup walkthrough. Do not include passwords on slides.",
+   "source": "demo.txt; Figma 237 series and Sales frames; Spec §11; FigJam shared record.",
+   "verify": "Verify cross-role demo actions, data persistence, login, version, risk and reset procedure. Confirm scenario and screenshots.",
+   "bridge": "Close by explaining how the proposed solution should be evaluated."
+  }
+ },
+ {
+  "n": "59",
+  "act": "Bring The House Together",
+  "title": "Measure the work, not the number of screens.",
+  "f": {
+   "copy": "The intended value is faster access to context, clearer responsibilities and earlier visibility of risk. The next step is to test whether the experience actually delivers those outcomes.",
+   "detail": "Baseline: reported 24–48-hour pricing response. Proposed measures: quote turnaround, lead ownership/follow-up, time to find client history, time to answer piece-status questions, duplicate entry, risk acknowledgement, task completion and sustained adoption. Validate with role-specific task tests and a controlled pilot.",
+   "assets": "Interview baseline; spec §§17–18; user confirms no additional interviews or testing.",
+   "comp": "Baseline / intended change / measure / status matrix, plus task-based validation and pilot roadmap. No claimed gains; pricing target discrepancy noted.",
+   "motion": "Static, readable evidence table; subtle roadmap reveal.",
+   "why": "No measured improvements or formal usability results are established by the supplied material. If the team has actual stakeholder feedback or testing, add date, method, sample, task, findings and changes. Define targets with business; test permissions, accessibility, data accuracy and failure states. Future: validated integrations, migration and adoption.",
+   "source": "Interview p11; Spec §§17–18; Figma costing target 237:6983.",
+   "verify": "No additional interviews or usability tests have occurred. Establish a role-specific task-testing plan; confirm agreed targets and pilot. No invented outcome percentages.",
+   "bridge": "End on the central design tension and what the team learned."
+  }
+ },
+ {
+  "n": "60",
+  "act": "Bring The House Together",
+  "title": "Acceptance checklist / final handoff",
+  "f": {
+   "copy": "Atelier OS explores how technology can support coordination while keeping the craft, judgement and client relationship in human hands. The work continues through validation.",
+   "detail": "Atelier OS explores how shared information, clear ownership and role-aware experiences can support the people responsible for every jewel. The goal is not to automate luxury, but to remove avoidable coordination so the relationship remains personal. Farah Khan World × ISDI.",
+   "assets": "Official lotus/emerald closing image; approved team credits; evidence appendix.",
+   "comp": "Full-width ivory/deep teal closing with actual brand image, orange thread resolves into restrained lotus motif; credits, sources, prototype link if approved, appendix accordion.",
+   "motion": "Slow final reveal, back-to-top link; nothing auto-loops.",
+   "why": "Reflect on the shift from a dashboard brief to systems thinking. Credit the team, research participants and sources as permitted. State the prototype is a step toward validation, not a deployed ERP. Invite the jury to examine the prototype and supporting documentation. Keep closing line simple and memorable.",
+   "source": "Spec §§1,17; interview p11; EA2; demo.txt.",
+   "verify": "Confirm final credits, acknowledgements, approved imagery, public link and confidentiality.",
+   "bridge": "Appendix follows: research evidence, full system maps, screen inventory, component library, AI log and validation plan. - Complete continuous scroll with all sixty anchors, approved copy and sources; include full bibliography, research evidence, expanded maps/permission matrix and original component inventory in accessible appendix, not repeated as main sections. - Asset manifest, rights and source credits, native Figma PNG/SVG exports and derived crops; separate genuine demo capture and designed-state evidence; do not redistribute credentials or protected data. - Source repo, README, content JSON, design tokens, reproducible run/build instructions, screenshot preview by act and clear QA report. Optional Behance-ready chapter images and a print layout, not a flattened website. - Team approvals: final brand photography rights, logo and green pattern, final Figma version, exact product tokens, role boundaries, approved AI contributions, title and credits. Price target remains unconfirmed. No usability or business outcome claim. Figma export access and demo behavior remain blockers, not reasons to fabricate assets. - Before calling the build complete, visually inspect every chapter and feature crop, ensure imagery, words and motion strengthen the same narrative; check 360/390/768/1440 widths, keyboard and reduced motion, source traceability, asset attribution, no leaks, no overflow or missing images. Deliver a list of unresolved assets rather than quietly using fake UI."
+  }
+ }
+]
