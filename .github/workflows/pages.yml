@@ -35,6 +35,28 @@ jobs:
           mkdir -p _site
           unzip -q public-site.zip -d _site
           touch _site/.nojekyll
+      - name: Inline stylesheet for Pages
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+
+          root = Path("_site")
+          index_path = root / "index.html"
+          page = index_path.read_text(encoding="utf-8")
+          pattern = re.compile(r'<link\b(?=[^>]*\brel="stylesheet")(?=[^>]*\bhref="([^"]+\.css)")[^>]*?/?>')
+          match = pattern.search(page)
+          if not match:
+              raise SystemExit("Stylesheet link not found in index.html")
+          css_url = match.group(1)
+          prefix = "/atelier-os-case-study/"
+          if not css_url.startswith(prefix):
+              raise SystemExit(f"Unexpected stylesheet path: {css_url}")
+          css_path = root / css_url[len(prefix):]
+          css = css_path.read_text(encoding="utf-8")
+          page = pattern.sub(lambda _: "<style>\n" + css + "\n</style>", page, count=1)
+          index_path.write_text(page, encoding="utf-8")
+          PY
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5
         with:
